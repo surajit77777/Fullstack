@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+</head>
+<body style="background-color: #f1f5f9; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; margin: 0; padding: 40px 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh;">
+
+    <div style="background-color: #ffffff; width: 100%; max-width: 950px; border-radius: 16px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); display: grid; grid-template-columns: 320px 1fr; overflow: hidden;">
+        
+        <div style="background-color: #1e293b; color: #f8fafc; padding: 45px 35px; display: flex; flex-direction: column; align-items: center;">
+            
+            <div style="width: 130px; height: 130px; border-radius: 50%; background: linear-gradient(135deg, #0ea5e9, #2563eb); display: flex; justify-content: center; align-items: center; margin-bottom: 24px; border: 4px solid #334155; box-shadow: 0 4px 12px rgba(0,0,0,0.2); font-size: 2.5rem; font-weight: 700; color: #ffffff; letter-spacing: 1px;">
+                MS
+            </div>
+
+            <h2 style="margin: 0; font-size: 1.6rem; font-weight: 600; letter-spacing: 0.5px; color: #ffffff;">Meghna Saikia</h2>
+            <p style="color: #38bdf8; font-size: 0.85rem; margin: 6px 0 30px 0; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600;">Developer & Analyst</p>
+
+            <div style="width: 100%; height: 1px; background-color: #334155; margin-bottom: 30px;"></div>
+
+            <div style="width: 100%; display: flex; flex-direction: column; gap: 20px;">
+                <div>
+                    <label style="display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; font-weight: 700;">Location</label>
+                    <span style="font-size: 0.95rem; color: #cbd5e1; line-height: 1.4;">Guwahati, Assam, India</span>
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; font-weight: 700;">Email Address</label>
+                    <span style="font-size: 0.95rem; color: #cbd5e1; line-height: 1.4; word-break: break-all;">meghna.saikia@email.com</span>
+                </div>
+
+                <div>
+                    <label style="display: block; font-size: 0.75rem; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; font-weight: 700;">Core Domain Focus</label>
+                    <span style="font-size: 0.95rem; color: #cbd5e1; line-height: 1.4;">Formal Languages & Data Visualization</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="padding: 50px 45px; background-color: #ffffff; display: flex; flex-direction: column; justify-content: center;">
+            
+            <div style="margin-bottom: 40px;">
+                <h3 style="color: #0f172a; font-size: 1.4rem; font-weight: 700; margin: 0 0 10px 0; text-transform: uppercase; letter-spacing: 0.5px;">Technical Core Framework</h3>
+                <p style="color: #64748b; font-size: 1rem; margin: 0; line-height: 1.6;">Proficiency evaluation metrics across computer science theoretical models and core analytical modules.</p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                
+                <div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; color: #334155;">
+                        <span>Automata Theory & Formal Grammars</span>
+                        <span style="color: #2563eb; font-weight: 700;">90%</span>
+                    </div>
+                    <div style="width: 100%; height: 10px; background-color: #f1f5f9; border-radius: 5px; overflow: hidden;">
+                        <div style="width: 90%; height: 100%; background: linear-gradient(90deg, #2563eb, #0ea5e9); border-radius: 5px;"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; color: #334155;">
+                        <span>Data Manipulation (Pandas DataFrames)</span>
+                        <span style="color: #2563eb; font-weight: 700;">85%</span>
+                    </div>
+                    <div style="width: 100%; height: 10px; background-color: #f1f5f9; border-radius: 5px; overflow: hidden;">
+                        <div style="width: 85%; height: 100%; background: linear-gradient(90deg, #2563eb, #0ea5e9); border-radius: 5px;"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; color: #334155;">
+                        <span>Matrix Computations (NumPy Arrays)</span>
+                        <span style="color: #2563eb; font-weight: 700;">80%</span>
+                    </div>
+                    <div style="width: 100%; height: 10px; background-color: #f1f5f9; border-radius: 5px; overflow: hidden;">
+                        <div style="width: 80%; height: 100%; background: linear-gradient(90deg, #2563eb, #0ea5e9); border-radius: 5px;"></div>
+                    </div>
+                </div>
+
+                <div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95rem; font-weight: 600; color: #334155;">
+                        <span>Data Visualization (Matplotlib & Seaborn)</span>
+                        <span style="color: #2563eb; font-weight: 700;">75%</span>
+                    </div>
+                    <div style="width: 100%; height: 10px; background-color: #f1f5f9; border-radius: 5px; overflow: hidden;">
+                        <div style="width: 75%; height: 100%; background: linear-gradient(90deg, #2563eb, #0ea5e9); border-radius: 5px;"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="margin-top: 40px; background-color: #f8fafc; border-left: 4px solid #2563eb; padding: 18px; border-radius: 0 8px 8px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.02);">
+                <p style="margin: 0; font-size: 0.88rem; color: #475569; line-height: 1.5;">
+                    <strong>Academic Overview:</strong> Verified operational understanding of multi-dimensional vector systems, relational algebra mapping schemas, and graph distribution logic properties.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
